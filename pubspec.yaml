@@ -1,0 +1,27 @@
+name: slow_file_system
+description: Simulate slow file systems by wrapping package:file with delayed I/O operations and delayed returned file objects.
+version: 1.0.0
+repository: https://github.com/stephane-archer/dart_slow_file_system
+issue_tracker: https://github.com/stephane-archer/dart_slow_file_system/issues
+environment:
+  sdk: ^3.8.0
+
+topics:
+  - file-system
+  - testing
+  - latency
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  windows:
+
+dependencies:
+  file: ^7.0.1
+  path: ^1.9.1
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
